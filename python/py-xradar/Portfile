@@ -4,7 +4,7 @@ PortSystem          1.0
 PortGroup           python 1.0
 
 name                py-xradar
-version             0.13.0
+version             0.14.0
 revision            0
 
 license             MIT
@@ -17,11 +17,11 @@ homepage            https://github.com/openradar/xradar
 supported_archs     noarch
 platforms           {darwin any}
 
-checksums           rmd160  1b71fd783236524b24aecfc0bbccf741ab08a092 \
-                    sha256  3bb0f4b433702b0abf55f81aeb125bffc6769062794c0896850e9ddf59800b1e \
-                    size    391544
+checksums           rmd160  bffaec7836d246de2fc578e9cd7fc2643b35997c \
+                    sha256  cfc0611a86877484af6cf73aa66a16ebbcf6e9db0d137340ea07bf26380d4393 \
+                    size    467061
 
-python.versions     312 313 314
+python.versions     312 313 314 315
 
 if {${name} ne ${subport}} {
     depends_build-append \
