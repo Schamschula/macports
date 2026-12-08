@@ -1,0 +1,37 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:ft=tcl:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           python 1.0
+
+name                py-google-api-core
+python.rootname     google_api_core
+version             2.46.0
+revision            0
+
+categories-append   www devel
+license             Apache-2
+maintainers         nomaintainer
+description         Google API client core library
+long_description    {*}${description}
+homepage            https://github.com/googleapis/google-cloud-python/tree/main/packages/google-api-core
+
+supported_archs     noarch
+platforms           {darwin any}
+
+distname            google_api_core-${version}
+
+checksums           rmd160  8d3980861fef54707602182e6ed06a7d14c43642 \
+                    sha256  366e15efcac99677d83dc5f8abc3a533b9e41be771389624e307c44d60819f9b \
+                    size    315423
+
+python.versions     310 311 312 313 314 315
+
+if {${name} ne ${subport}} {
+    depends_lib-append \
+                    port:py${python.version}-google-auth \
+                    port:py${python.version}-googleapis-common-protos \
+                    port:py${python.version}-opentelemetry-api \
+                    port:py${python.version}-protobuf3 \
+                    port:py${python.version}-proto-plus \
+                    port:py${python.version}-requests
+}
