@@ -1,0 +1,35 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:ft=tcl:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           python 1.0
+
+name                py-google-cloud-storage
+python.rootname     google_cloud_storage
+version             3.18.0
+revision            0
+
+categories-append   www
+license             Apache-2
+maintainers         nomaintainer
+description         Google Cloud Storage API client library
+long_description    {*}${description}
+homepage            https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage
+
+platforms           {darwin any}
+supported_archs     noarch
+
+checksums           rmd160  aa06fd42f02733dcf093016dad26b3b339ce2ce6 \
+                    sha256  995c8becf762b7b97e689f88d847f19c2a68dac61d38d93d10837c944add01f5 \
+                    size    17372699
+
+python.versions     311 312 313 314 315
+
+if {${name} ne ${subport}} {
+    depends_lib-append \
+                    port:py${python.version}-google-api-core \
+                    port:py${python.version}-google-auth \
+                    port:py${python.version}-google-cloud-core \
+                    port:py${python.version}-google-crc32c \
+                    port:py${python.version}-google-resumable-media \
+                    port:py${python.version}-requests
+}
