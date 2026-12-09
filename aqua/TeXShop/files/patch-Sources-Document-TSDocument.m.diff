@@ -1,0 +1,11 @@
+--- Sources/Document/TSDocument.m.orig	2026-12-08 11:03:23
++++ Sources/Document/TSDocument.m	2026-12-09 12:56:15
+@@ -48,7 +48,7 @@
+ #import "TSOlderPanelLayout.h"
+ #import "TSExperimentConsoleController.h"
+ #include <sys/xattr.h>
+-#import <OgreKit/OgreKit.h> // zenitani 1.35 (A)
++#import "Frameworks/OgreKit.framework/Headers/OgreKit/OgreKit.h" // zenitani 1.35 (A)
+ 
+ #if 0
+ #import <Security/Authorization.h>
