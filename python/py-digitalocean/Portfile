@@ -14,6 +14,9 @@ description         Easy access to Digital Ocean APIs to deploy droplets, images
 long_description    {*}${description}
 homepage            https://github.com/koalalorenzo/python-digitalocean
 
+platforms           {darwin any}
+supported_archs     noarch
+
 checksums           rmd160  1e13047b3e66fe4e24e755806f7162fa0600268b \
                     sha256  107854fde1aafa21774e8053cf253b04173613c94531f75d5a039ad770562b24 \
                     size    33586
