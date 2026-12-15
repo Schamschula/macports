@@ -13,6 +13,9 @@ description         A Python to Vega-expression transpiler.
 long_description    {*}${description}
 homepage            https://github.com/QuantStack/py2vega
 
+platforms           {darwin any}
+supported_archs     noarch
+
 checksums           rmd160  98d7e5d4084a0f21dd65b944ed503904ee1e15f3 \
                     sha256  56e7f7c338db8014658e728fa4c698d316b6ca2513d5ce9cc91007617e6aba90 \
                     size    15929
