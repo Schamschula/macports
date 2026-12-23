@@ -5,7 +5,7 @@ PortGroup           python 1.0
 
 name                py-arm-pyart
 python.rootname     arm_pyart
-version             2.3.0
+version             2.4.2
 
 revision            0
 categories-append   science
@@ -16,11 +16,11 @@ long_description    {*}${description} containing a growing collection of weather
                     algorithms and utilities build on top of the Scientific Python stack.
 homepage            https://github.com/ARM-DOE/pyart
 
-checksums           rmd160  a7befd4fe0363b32eaf1ea638121b33c04af7e5b \
-                    sha256  413b522005f64c10aacef388a7ba68789d245c524df8fa0bb676d96605b6dc7c \
-                    size    67173121
+checksums           rmd160  9d3151c7c10e1d807d9c7b48823e7b5d43b09934 \
+                    sha256  2f5c8216d8ca67ba6c8d21aabfa47fcaa0f43ea5369b1a0da72f6e1ef69971cc \
+                    size    68492592
 
-python.versions     311 312 313 314
+python.versions     311 312 313 314 315
 
 if {${name} ne ${subport}} {
     depends_build-append \
@@ -29,6 +29,7 @@ if {${name} ne ${subport}} {
 
     depends_lib-append  \
                     port:py${python.version}-cartopy \
+                    port:py${python.version}-certifi \
                     port:py${python.version}-cftime \
                     port:py${python.version}-fsspec \
                     port:py${python.version}-matplotlib \
