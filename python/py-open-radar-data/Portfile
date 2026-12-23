@@ -21,7 +21,7 @@ checksums           rmd160  16984ad7f2610429f76d2e4d7fbe017894819b0e \
                     sha256  2fe3434d3e26d03c7f0c139a7105bbf72c0f0b4941e89da7f3aeb2bb1d1e8584 \
                     size    22494
 
-python.versions     310 311 312 313 314
+python.versions     311 312 313 314 315
 
 if {${name} ne ${subport}} {
     depends_build-append \
