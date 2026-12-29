@@ -9,8 +9,7 @@ revision            0
 
 license             MIT
 maintainers         {mps @Schamschula} openmaintainer
-description         mtmpinvl2 — Tabular Matrix Problems via Pseudoinverse Estimation \
-                    (α = 1)
+description         Tabular Matrix Problems via Pseudoinverse Estimation (α = 1)
 long_description    {*}${description}
 
 supported_archs     noarch

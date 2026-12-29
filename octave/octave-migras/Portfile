@@ -9,7 +9,7 @@ revision            0
 
 license             MIT
 maintainers         {mps @Schamschula} openmaintainer
-description         
+description         Imputation-Initialized Generalized RAS
 long_description    {*}${description}
 
 supported_archs     noarch

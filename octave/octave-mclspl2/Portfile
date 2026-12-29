@@ -9,7 +9,7 @@ revision            0
 
 license             MIT
 maintainers         {mps @Schamschula} openmaintainer
-description         mclspl2 — Convex Least Squares Programming (α = 1)
+description         Convex Least Squares Programming (α = 1)
 long_description    {*}${description}
 
 supported_archs     noarch

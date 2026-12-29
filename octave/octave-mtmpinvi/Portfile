@@ -9,8 +9,7 @@ revision            0
 
 license             MIT
 maintainers         {mps @Schamschula} openmaintainer
-description         mtmpinvi — Interactive Tabular Matrix Problems via Pseudoinverse \
-                    Estimation.
+description         Interactive Tabular Matrix Problems via Pseudoinverse Estimation.
 long_description    {*}${description}
 
 supported_archs     noarch
