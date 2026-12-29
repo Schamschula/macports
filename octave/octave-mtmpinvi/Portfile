@@ -7,7 +7,7 @@ octave.setup        github econcz mtmpinvi 1.1.6 v
 github.tarball_from releases
 revision            0
 
-license             GPL-3+
+license             MIT
 maintainers         {mps @Schamschula} openmaintainer
 description         mtmpinvi — Interactive Tabular Matrix Problems via Pseudoinverse \
                     Estimation.

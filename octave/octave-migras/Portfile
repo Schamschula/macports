@@ -7,7 +7,7 @@ octave.setup        github econcz migras 2.3.0 v
 github.tarball_from releases
 revision            0
 
-license             GPL-3+
+license             MIT
 maintainers         {mps @Schamschula} openmaintainer
 description         
 long_description    {*}${description}
