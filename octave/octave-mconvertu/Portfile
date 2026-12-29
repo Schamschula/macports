@@ -1,0 +1,20 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           octave 1.0
+
+octave.setup        github econcz mconvertu 1.1.6 v
+github.tarball_from releases
+revision            0
+
+license             MIT
+maintainers         {mps @Schamschula} openmaintainer
+description         From/to Classification Converter
+long_description    {*}${description}
+
+supported_archs     noarch
+platforms           {darwin any}
+
+checksums           rmd160  08812063ee9f0b2ea312b8ee0cf76bc3da7b48c3 \
+                    sha256  d4b91210355f05f8dbb3cb1c4df042f9ea32a0fc9e5f747634fcd074a61e1148 \
+                    size    176818
