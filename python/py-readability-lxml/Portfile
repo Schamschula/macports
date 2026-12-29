@@ -1,0 +1,45 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:ft=tcl:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           python 1.0
+
+name                py-readability-lxml
+python.rootname     readability_lxml
+version             0.9
+revision            0
+
+categories-append   textproc
+license             Apache-2
+maintainers         nomaintainer
+description         fast html to text parser (article readability tool)
+long_description    {*}${description}
+homepage            https://github.com/buriy/python-readability
+
+supported_archs     noarch
+platforms           {darwin any}
+
+checksums           rmd160  48d6b8153c4b20e970bc2420c788de14ef540b1f \
+                    sha256  f7a5f88ee194ed6c5aa36d14593fbfb20c5d7bb8f3f5bc57734288d45a5abe26 \
+                    size    25187
+
+python.versions     311 312 313 314 315
+
+if {${name} ne ${subport}} {
+    depends_lib-append \
+                    port:py${python.version}-chardet \
+                    port:py${python.version}-cssselect \
+                    port:py${python.version}-lxml
+
+    post-destroot {
+        set docdir ${prefix}/share/doc/${subport}
+        xinstall -d ${destroot}${docdir}
+        xinstall -m 0644 -W ${worksrcpath} README.md \
+                    ${destroot}${docdir}
+    }
+
+    pre-test {
+        delete       ${test.target}/__init__.py
+    }
+
+    test.run         yes
+}
