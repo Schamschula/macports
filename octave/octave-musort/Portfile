@@ -1,0 +1,20 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           octave 1.0
+
+octave.setup        github econcz musort 2.0.4 v
+github.tarball_from releases
+revision            0
+
+license             MIT
+maintainers         {mps @Schamschula} openmaintainer
+description         Stable, Locale-Aware Sorting
+long_description    {*}${description}
+
+supported_archs     noarch
+platforms           {darwin any}
+
+checksums           rmd160  64a5b0ac2849a98bfbc3afb0cfdb190c4a3e865d \
+                    sha256  d19887cb02752277e464e59bdbb42a3bbfb801ad5fd3ce95fe4548d938b186ba \
+                    size    33323
