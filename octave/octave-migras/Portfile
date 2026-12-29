@@ -1,0 +1,22 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           octave 1.0
+
+octave.setup        github econcz migras 2.3.0 v
+github.tarball_from releases
+revision            0
+
+license             GPL-3+
+maintainers         {mps @Schamschula} openmaintainer
+description         
+long_description    {*}${description}
+
+supported_archs     noarch
+platforms           {darwin any}
+
+checksums           rmd160  cdf9e1beb9e3a134a4b3acecc165c8b6ba192b5a \
+                    sha256  51f98035e842f8a2f2f3fc17c0a0da7c8ee48bdbab1a7f9b602a8801e2cd1768 \
+                    size    617024
+
+depends_lib         port:octave-mtmpinvi
