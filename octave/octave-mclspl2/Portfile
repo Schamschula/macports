@@ -1,0 +1,20 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           octave 1.0
+
+octave.setup        github econcz mclspl2 1.1.4 v
+github.tarball_from releases
+revision            0
+
+license             MIT
+maintainers         {mps @Schamschula} openmaintainer
+description         mclspl2 — Convex Least Squares Programming (α = 1)
+long_description    {*}${description}
+
+supported_archs     noarch
+platforms           {darwin any}
+
+checksums           rmd160  2a266b04e912341909aed81c3f7d5f0f10313541 \
+                    sha256  4c36f5d53396c1af5a3da4cb43ebc314593a6a035f1c036ee7916d8889142c8c \
+                    size    122311
