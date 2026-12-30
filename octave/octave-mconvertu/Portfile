@@ -3,7 +3,7 @@
 PortSystem          1.0
 PortGroup           octave 1.0
 
-octave.setup        github econcz mconvertu 1.1.6 v
+octave.setup        github econcz mconvertu 1.2.0 v
 github.tarball_from releases
 revision            0
 
@@ -15,6 +15,6 @@ long_description    {*}${description}
 supported_archs     noarch
 platforms           {darwin any}
 
-checksums           rmd160  08812063ee9f0b2ea312b8ee0cf76bc3da7b48c3 \
-                    sha256  d4b91210355f05f8dbb3cb1c4df042f9ea32a0fc9e5f747634fcd074a61e1148 \
-                    size    176818
+checksums           rmd160  d8e1f0750b6ca4070c4cd5b7013a995f33a4e28f \
+                    sha256  3edb637c46b7897bb7abc19d1705e5e20c90bfb8a5db084425163abbfa59b0c7 \
+                    size    411614
