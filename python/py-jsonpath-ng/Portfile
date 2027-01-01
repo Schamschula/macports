@@ -18,6 +18,9 @@ long_description    {*}${description} jsonpath-ng selects values from JSON-like 
                     extend.
 homepage            https://github.com/jsonpath-ng/jsonpath-ng
 
+platforms           {darwin any}
+supported_archs     noarch
+
 checksums           rmd160  640ad2fbbab481d42a4a270884f4d5c4f04d15b9 \
                     sha256  ea3d8ccfa32f16061d78faaae4a159078817a11be64ddd46481f4ff36d2b5be4 \
                     size    124374
