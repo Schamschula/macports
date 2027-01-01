@@ -13,6 +13,9 @@ description         Convert HTML to markdown.
 long_description    {*}${description}
 homepage            https://github.com/matthewwithanm/python-markdownify
 
+platforms           {darwin any}
+supported_archs     noarch
+
 checksums           rmd160  4e4e978ea93e51ceea16910e5515d76e317ecad4 \
                     sha256  3837f5eb4caa627473451f9ebb91e00d0f12120fc64d64246bea23934244bd01 \
                     size    19301
